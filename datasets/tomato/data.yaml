@@ -1,0 +1,19 @@
+# Tomato Leaf Disease Detection Dataset
+# 训练配置（YOLOv8）
+
+path: /Users/ahs/Documents/文档/番茄叶片病害检测/datasets/tomato
+train: images/train
+val: images/val
+
+nc: 10
+names:
+  0: 番茄细菌性斑点病
+  1: 番茄早疫病
+  2: 番茄晚疫病
+  3: 番茄叶霉病
+  4: 番茄斑枯病
+  5: 番茄二斑叶螨危害
+  6: 番茄靶斑病
+  7: 番茄黄化曲叶病毒病
+  8: 番茄花叶病毒病
+  9: 健康番茄叶
